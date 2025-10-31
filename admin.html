@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - E-Smart Learning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">E-Smart Learning Admin</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+    </nav>
+
+    <div class="course-container">
+        <h2>Manage Courses</h2>
+
+        <div class="form-container">
+            <input type="hidden" id="courseId">
+            <input type="text" id="title" placeholder="Course Title" required><br><br>
+            <textarea id="description" placeholder="Course Description"></textarea><br><br>
+            <input type="number" id="price" placeholder="Price" step="0.01" required><br><br>
+            <button id="saveBtn" class="btn">Add Course</button>
+        </div>
+
+        <h3>Existing Courses</h3>
+        <div id="coursesList"></div>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
